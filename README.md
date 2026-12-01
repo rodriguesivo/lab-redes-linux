@@ -4,7 +4,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 
 ## Ambiente do Laboratório
 - **Cloud (WAN):** VM Ubuntu 24.04 LTS na Oracle Cloud (Always Free)
-- **- **Local (LAN):** VM Rocky Linux 9 (`Minimal ISO` via KVM/QEMU + `virt-manager` em rede NAT `virbr0`)
+- **Local (LAN):** VM Rocky Linux 9 (`Minimal ISO` via KVM/QEMU + `virt-manager` em rede NAT `virbr0`)
 
 ## Documentação e Estudos de Caso
 - [01 - Provisionamento da VM na Oracle Cloud](./01-vm-oracle-cloud.md)
