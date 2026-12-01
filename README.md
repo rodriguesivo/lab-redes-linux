@@ -1,6 +1,6 @@
 # Laboratório Prático: Redes, Linux e Cloud
 
-Repositório com anotações, configurações e resolução de problemas reais dos meus estudos práticos voltados para Suporte N1 e NOC.
+Repositório com anotações, configurações e resolução de problemas reais dos meus estudos práticos.
 
 ## Ambiente do Laboratório
 - **Cloud (WAN):** VM Ubuntu 24.04 LTS na Oracle Cloud (Always Free)
