@@ -10,5 +10,6 @@ Repositório com anotações, configurações e resolução de problemas reais d
 ## Documentação e Estudos de Caso
 - [01 - Provisionamento da VM na Oracle Cloud](./01-vm-oracle-cloud.md)
 - [02 - Troubleshooting: Erro de permissão na chave privada SSH](./02-erro-permissao-ssh.md)
-- [03 - Configuração da VM Local com Rocky Linux 9 (KVM/virt-manager)](./03-vm-local-rocky-linux.md)
+- [03 - Configuração da VM Local com Rocky Linux 9 (Vagrant + KVM/libvirt)](./03-vm-local-rocky-linux.md)
+
 
