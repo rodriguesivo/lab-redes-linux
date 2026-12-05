@@ -1,4 +1,4 @@
-## 1. Sistema Operacional Base(Debian 13)
+## 1. Sistema Operacional Base (Debian 13)
 Foi realizada uma instalação mínima utilizando a imagem **Debian 13(**Debian 13 (Trixie) `netinst`**, sem ambiente gráfico (*headless*), mantendo apenas os utilitários essenciais e o servidor SSH para acesso remoto e baixo consumo de recursos.
 
 ## 2. Atualizei o sistema
