@@ -4,7 +4,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 
 ## Ambiente do Laboratório
 - **Cloud (WAN):** VM Ubuntu 24.04 LTS na Oracle Cloud (Always Free)
-- **Host Local (LAN)**: Notebook servidor físico (entropia — Debian 13 Trixie, Intel Celeron 1017U 1.60GHz, 2 cores, 1,7 GiB RAM, 465,8 GB
+- **Host Local (LAN)**: Notebook servidor físico (entropia — Debian 13 Trixie, Intel Celeron 1017U 1.60GHz, 2 cores, 1,7 GiB RAM, 465,8 GB)
 - **Local (LAN):** VM Rocky Linux 9 (Vagrant + KVM/libvirt em rede NAT `virbr0`)
 
 
@@ -12,5 +12,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 - [01 - Provisionamento da VM na Oracle Cloud](./01-vm-oracle-cloud.md)
 - [02 - Troubleshooting: Erro de permissão na chave privada SSH](./02-erro-permissao-ssh.md)
 - [03 - Configuração da VM Local com Rocky Linux 9 (Vagrant + KVM/libvirt)](./03-vm-local-rocky-linux.md)
+- [04 - Provisionamento do Host Local com Debian 13 (entropia)](./04-host-local-debian-entropia.md)
+
 
 
