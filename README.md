@@ -14,6 +14,9 @@ Repositório com anotações, configurações e resolução de problemas reais d
 - [03 - Configuração da VM Local com Rocky Linux 9 (Vagrant + KVM/libvirt)](./03-vm-local-rocky-linux.md)
 - [04 - Provisionamento e Pós-Instalação do Host Local com Debian 13 (entropia)](./04-host-local-debian.md)
 - [05 - Configuração de IP Estático no Host Local (entropia)](./05-ip-estático-debian.md)
+- [06 - Troubleshooting: Falha de resolução DNS após configurar IP estático no Debian 13](./06-troubleshooting-dns-debian.md)
+
+
 
 
 
