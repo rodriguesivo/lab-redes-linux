@@ -27,17 +27,17 @@ sudo systemctl restart systemd-logind
 
 ## 5. Instruí o gerenciador de boot (GRUB) a passar o parâmetro consoleblank=60 diretamente para o kernel do Linux toda vez que o sistema inicia, configurando o driver de vídeo do modo texto (TTY) para desligar a saída de vídeo após 60 segundos sem atividade no teclado local.
 
-1. Editei o arquivo do GRUB:
+* Editei o arquivo do GRUB:
 
 ```bash
 sudo vi /etc/default/grub
 ```
-2. Alterei a linha `GRUB_CMDLINE_DEFAULT` para incluir `consoleblank=60`:
+* Alterei a linha `GRUB_CMDLINE_DEFAULT` para incluir `consoleblank=60`:
 
 ```ini
 GRUB_CMDLINE_LINUX_DEFAULT="quiet consoleblank=60"
 ```
-3. Atualizei e reiniciei o GRUB:
+* Atualizei e reiniciei o GRUB:
 
 ```bash
 sudo update-grub && sudo reboot
