@@ -1,4 +1,4 @@
-## 1. Sistema Operacional Base (Debian 13)
+## 1. Sistema Operacional Base(Debian 13)
 Foi realizada uma instalação mínima utilizando a imagem **Debian 13(**Debian 13 (Trixie) `netinst`**, sem ambiente gráfico (*headless*), mantendo apenas os utilitários essenciais e o servidor SSH para acesso remoto e baixo consumo de recursos.
 
 ## 2. Atualizei o sistema
@@ -6,14 +6,14 @@ Foi realizada uma instalação mínima utilizando a imagem **Debian 13(**Debian 
 sudo apt update && sudo apt upgrade -y
 ```
 
-## 3. Impedi que o notebook entre em suspensão ou hibernação ao fechar a tampa
+## 3. Impedi que o notebook entre em suspenção ou hibernação ao fechar a tampa
 
-* Editei o arquivo de configuação do logind:
+* editei o arquivo de configuação do logind:
 ```bash
 sudo vi /etc/systemd/logind.conf
 ```
 
-* Descomentei as seguinte linhas e defeni como ignore:
+* descomentei as seguinte linhas e defeni como ignore:
 ```ini
 HandleLidSwitch=ignore
 HandleLidSwitchExternalPower=ignore
@@ -27,21 +27,22 @@ sudo systemctl restart systemd-logind
 
 ## 5. Instruí o gerenciador de boot (GRUB) a passar o parâmetro consoleblank=60 diretamente para o kernel do Linux toda vez que o sistema inicia, configurando o driver de vídeo do modo texto (TTY) para desligar a saída de vídeo após 60 segundos sem atividade no teclado local.
 
-* Editei o arquivo do GRUB:
+1. Editei o arquivo do GRUB:
 
 ```bash
 sudo vi /etc/default/grub
 ```
-* Alterei a linha `GRUB_CMDLINE_DEFAULT` para incluir `consoleblank=60`:
+2. Alterei a linha `GRUB_CMDLINE_DEFAULT` para incluir `consoleblank=60`:
 
 ```ini
 GRUB_CMDLINE_LINUX_DEFAULT="quiet consoleblank=60"
 ```
-* Atualizei e reiniciei o GRUB:
+3. Atualizei e reiniciei o GRUB:
 
 ```bash
 sudo update-grub && sudo reboot
 ```
+
 
 
 
