@@ -41,5 +41,3 @@ sudo systemctl restart networking
 ```
 
 
-```
-
