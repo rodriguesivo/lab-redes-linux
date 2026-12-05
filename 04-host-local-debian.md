@@ -8,12 +8,12 @@ sudo apt update && sudo apt upgrade -y
 
 ## 3. Impedi que o notebook entre em suspensão ou hibernação ao fechar a tampa
 
-* editei o arquivo de configuação do logind:
+* Editei o arquivo de configuação do logind:
 ```bash
 sudo vi /etc/systemd/logind.conf
 ```
 
-* descomentei as seguinte linhas e defeni como ignore:
+* Descomentei as seguinte linhas e defeni como ignore:
 ```ini
 HandleLidSwitch=ignore
 HandleLidSwitchExternalPower=ignore
