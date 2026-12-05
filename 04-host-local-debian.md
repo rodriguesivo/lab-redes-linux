@@ -6,7 +6,7 @@ Foi realizada uma instalação mínima utilizando a imagem **Debian 13(**Debian 
 sudo apt update && sudo apt upgrade -y
 ```
 
-## 3. Impedi que o notebook entre em suspenção ou hibernação ao fechar a tampa
+## 3. Impedi que o notebook entre em suspensão ou hibernação ao fechar a tampa
 
 * editei o arquivo de configuação do logind:
 ```bash
