@@ -13,6 +13,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 - [02 - Troubleshooting: Erro de permissão na chave privada SSH](./02-erro-permissao-ssh.md)
 - [03 - Configuração da VM Local com Rocky Linux 9 (Vagrant + KVM/libvirt)](./03-vm-local-rocky-linux.md)
 - [04 - Provisionamento e Pós-Instalação do Host Local com Debian 13 (entropia)](./04-host-local-debian.md)
+- [05 - Configuração de IP Estático no Host Local (entropia)](./05-ip-estatico-debian.md)
 
 
 
