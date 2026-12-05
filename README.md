@@ -4,6 +4,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 
 ## Ambiente do Laboratório
 - **Cloud (WAN):** VM Ubuntu 24.04 LTS na Oracle Cloud (Always Free)
+- **Host Local (LAN)**: Notebook servidor físico (entropia — Debian 13 Trixie, Intel Celeron 1017U 1.60GHz, 2 cores, 1,7 GiB RAM, 465,8 GB
 - **Local (LAN):** VM Rocky Linux 9 (Vagrant + KVM/libvirt em rede NAT `virbr0`)
 
 
