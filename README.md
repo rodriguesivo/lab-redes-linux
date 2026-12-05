@@ -12,7 +12,7 @@ Repositório com anotações, configurações e resolução de problemas reais d
 - [01 - Provisionamento da VM na Oracle Cloud](./01-vm-oracle-cloud.md)
 - [02 - Troubleshooting: Erro de permissão na chave privada SSH](./02-erro-permissao-ssh.md)
 - [03 - Configuração da VM Local com Rocky Linux 9 (Vagrant + KVM/libvirt)](./03-vm-local-rocky-linux.md)
-- [04 - Provisionamento do Host Local com Debian 13 (entropia)](./04-host-local-debian-entropia.md)
+- [04 - Provisionamento e Pós-Instalação do Host Local com Debian 13 (entropia)](./04-host-local-debian-entropia.md)
 
 
 
